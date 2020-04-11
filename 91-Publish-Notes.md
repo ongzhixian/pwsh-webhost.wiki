@@ -11,6 +11,11 @@ To register a local repository:
 
 This registers a repository name 'pwsh-repository' that uses 'D:\Apps\PwshRepository' as storage location.
 
+It might be helpful to set that repository as trusted so that PowerShell do not prompt you every time
+you install a module from there:
+
+    Set-PSRepository -Name 'pwsh-repository' -InstallationPolicy Trusted
+
 To unregister repository:
 
     Unregister-PSRepository -Name 'pwsh-repository'
