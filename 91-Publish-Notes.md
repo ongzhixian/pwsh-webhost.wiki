@@ -15,7 +15,7 @@ To unregister repository:
 
     Unregister-PSRepository -Name 'pwsh-repository'
 
-To publish a module to repository:
+To publish a module to repository (.nupkg):
 
     Publish-Module -Path 'D:\src\github.com\ongzhixian\pwsh-webhost\WebHost' -Repository 'pwsh-repository'
 
