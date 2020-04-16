@@ -1,7 +1,13 @@
 # Overview
 
-The goal of this project is to develop a PowerShell module that can be published to a PowerShell repository and imported from elsewhere for reuse.
+The goal of this project is to develop a PowerShell module that will host web site locally.
 
-Using PowerShell Core 7.0 as development platform.
+This is helpful if you want to quickly host a static web site and see what it looks like in a browser.
 
-Target PowerShell repository is [PowerShell Gallery](https://www.powershellgallery.com/)
+## Inspiration
+
+The programming language Python has a nifty way of doing this:
+
+```python -m SimpleHTTPServer 8000```
+
+I want to do something similar using PowerShell Core.

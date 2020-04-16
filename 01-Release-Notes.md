@@ -1,5 +1,6 @@
 # Release notes
 
-## Version 0.0.1
+## Version 0.0.2
 
-Initial version.
+Initial version of WebHost module.  
+Offers the basic usage.
